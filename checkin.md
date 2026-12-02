@@ -3,13 +3,14 @@
 Luke Griscom, FA 550. Executive Dashboard track. December 2, 2026.
 
 **Repository:** https://github.com/lukegriscom/cftc-positioning-dashboard (code, processed data, README with run steps; screenshots in `docs/checkin/`)
+
 **Running artifact:** not deployed yet. It runs locally with `streamlit run app.py`; the public link is a Section 3 item.
 
 ## 1. What exists
 
 **Built and working**
 
-- **Data refresh.** `pipeline/refresh.py` reruns my A3 pipeline on fresh CFTC, FRED and Yahoo files and holds back any report the volatility data has not reached; on December 2 it joined every report through November 24 and passed all six validation checks. *Evidence:* `data/processed/refresh_report.txt` ("Newest CFTC report (positions): 2026-11-24", "Joined through (vol and prices): 2026-11-24", "[PASS] V1" to "[PASS] V6").
+- **Data refresh.** `pipeline/refresh.py` reruns my A3 pipeline on fresh CFTC, FRED and Yahoo files and holds back any report the volatility data has not reached; on December 2 it joined every report through November 24 and passed all six validation checks. *Evidence:* `data/processed/refresh_report.txt` ("Joined through (vol and prices): 2026-11-24"; "[PASS] V1" to "[PASS] V6").
 - **New files checked against old ones.** Before using the December 2 downloads I compared them with my October copies: every overlapping FRED value and all 5,159 overlapping trading days of ETF prices match, and every row through October 6 is unchanged. *Evidence:* AMR #75.
 - **Decision screen on real data.** A Streamlit page with the verdict line, this-week tiles for the Nasdaq-100 and S&P 500, the week-after panel (all years −1.38, since 2020 −0.48), the track record and three limits lines. *Evidence:* Figure 1; `dashboard/app.py`.
 - **Two controls that work.** Spike sensitivity (top 5, 10 or 15% of weekly vol rises) changes every number on the screen, and the index choice changes the week-after panel. *Evidence:* Figure 1 (top 10%) against Figure 2 (top 5%), where the claim becomes −1.46 and only the November 3 spike qualifies.
@@ -36,7 +37,7 @@ Luke Griscom, FA 550. Executive Dashboard track. December 2, 2026.
 
 **Not changed:** the question, the data sources (Yahoo prices are still interim; WRDS access for CRSP has not been approved), the tool and the track.
 
-**What I tested that could have changed the question.** My proposal says I am wrong if the held-fixed week-after change averages zero or higher across the spikes since 2020. With three new spikes added, that average is −0.48 (−1.59 to +0.63, 29 spikes): still below zero, but not distinguishable from it. The three new spikes alone average +0.11, which leans against the claim but is far too few to decide it. The question is unchanged and still falsifiable, and the screen's third verdict wording is the one that appears if it fails.
+**What I tested that could have changed the question.** My proposal says I am wrong if the held-fixed week-after change averages zero or higher across the spikes since 2020. With three new spikes added, that average is −0.48 (−1.59 to +0.63, 29 spikes): still below zero, but not distinguishable from it. The three new spikes alone average +0.11, which leans against the claim but is far too few to decide it. The question is unchanged and still falsifiable; if it fails, the screen switches to its third verdict wording.
 
 ## 3. What is at risk
 
@@ -60,7 +61,9 @@ Luke Griscom, FA 550. Executive Dashboard track. December 2, 2026.
 
 ## 4. The log
 
-My capstone AMR log has 16 entries (#67 to #82), continuing the A1 to A5 log. All 16 were written on December 2. Nothing is logged between the proposal (November 11) and today because nothing capstone-specific was built in that time, and that gap is real. Today the log was kept as I went: each entry was written when the decision came up, and where I had no answer yet (#67, #69) my "I don't know yet" was logged before Claude's suggestion. Three entries are marked (#67 and #69 Accept with reasons; #80 Accept, reason still to write). The other 13 are not marked yet; I am leaving them open rather than filling them in quickly before submitting.
+My capstone AMR log has 16 entries (#67 to #82), continuing the A1 to A5 log, all written on December 2. Nothing is logged between the proposal (November 11) and today because nothing capstone-specific was built in that time, and that gap is real. Today the log was kept as I went: each entry was written when the decision came up, and where I had no answer yet (#67, #69) my "I don't know yet" was logged before Claude's suggestion. Three entries are marked (#67 and #69 Accept with reasons; #80 Accept, reason still to write). The other 13 are unmarked; I am leaving them open rather than filling them in quickly to submit.
+
+<div style="page-break-before: always"></div>
 
 ## Evidence
 
