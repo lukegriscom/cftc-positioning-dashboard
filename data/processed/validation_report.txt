@@ -1,0 +1,17 @@
+Validation report
+=================
+[PASS] V1 position accounting: 5,299 index-weeks; longs+spreads != OI in 0, shorts+spreads != OI in 0, net positions not summing to zero in 0
+[PASS] V2 grain and coverage: 0 duplicate keys; 0 index-weeks missing a trader type; longest gap in the four equity contracts 8 days; VIX gaps over 10 days match the 5 documented ones (yes); weeks per index {'Dow': 1068, 'Nasdaq-100': 1068, 'Russell 2000': 1068, 'S&P 500': 1068, 'VIX': 1027}
+[PASS] V3 join integrity: 0 rows missing volatility; max staleness 4 days (allowed 4); 0 values outside 5-100; 0 VIX rows after Dec 2007 missing a term ratio; 6 bad prints removed before the join
+[PASS] V4 Russell stitch continuity: 1063 week-over-week open-interest ratios outside the 2 venue roll week(s); most extreme 0.66 on 2006-06-20
+[PASS] V5 net position range: net_pct_oi spans -77.6 to 61.7
+[PASS] V6 price join (A4, Yahoo Finance (interim)): one security per ETF (yes); 0 equity index-weeks inside 2006-05-01 to 2026-12-02 missing a weekly return; max staleness 4 days (allowed 4); weekly returns span -19.4% to 12.4%
+
+Volatility closes removed as isolated bad prints:
+series       date  value  neighbor_median   vix
+VXDCLS 2021-07-13   2.71            15.16 17.12
+VXDCLS 2023-12-28  18.26            11.81 12.47
+VXDCLS 2024-01-12  19.09            11.70 12.70
+VXDCLS 2024-03-21  22.91            11.07 12.92
+VXDCLS 2024-09-17  24.52            14.90 17.61
+VXDCLS 2024-09-25  25.23            14.97 15.41
