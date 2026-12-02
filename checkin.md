@@ -4,7 +4,7 @@ Luke Griscom, FA 550. Executive Dashboard track. December 2, 2026.
 
 **Repository:** https://github.com/lukegriscom/cftc-positioning-dashboard (code, processed data, README with run steps; screenshots in `docs/checkin/`)
 
-**Running artifact:** not deployed yet. It runs locally with `streamlit run app.py`; the public link is a Section 3 item.
+**Running artifact:** https://cftcpositioningdashboard.streamlit.app/ (Streamlit Community Cloud, public, deployed December 2)
 
 ## 1. What exists
 
@@ -12,6 +12,7 @@ Luke Griscom, FA 550. Executive Dashboard track. December 2, 2026.
 
 - **Data refresh.** `pipeline/refresh.py` reruns my A3 pipeline on fresh CFTC, FRED and Yahoo files and holds back any report the volatility data has not reached; on December 2 it joined every report through November 24 and passed all six validation checks. *Evidence:* `data/processed/refresh_report.txt` ("Joined through (vol and prices): 2026-11-24"; "[PASS] V1" to "[PASS] V6").
 - **New files checked against old ones.** Before using the December 2 downloads I compared them with my October copies: every overlapping FRED value and all 5,159 overlapping trading days of ETF prices match, and every row through October 6 is unchanged. *Evidence:* AMR #75.
+- **Public deployment.** The dashboard runs at the link above for anyone, built from the repository's `main` branch. *Evidence:* the link; I opened it after deploying and it shows the same numbers as Figure 1.
 - **Decision screen on real data.** A Streamlit page with the verdict line, this-week tiles for the Nasdaq-100 and S&P 500, the week-after panel (all years −1.38, since 2020 −0.48), the track record and three limits lines. *Evidence:* Figure 1; `dashboard/app.py`.
 - **Two controls that work.** Spike sensitivity (top 5, 10 or 15% of weekly vol rises) changes every number on the screen, and the index choice changes the week-after panel. *Evidence:* Figure 1 (top 10%) against Figure 2 (top 5%), where the claim becomes −1.46 and only the November 3 spike qualifies.
 - **Track record scored out of sample.** Three new isolated Nasdaq-100 spikes (October 20, November 3, November 17) are scored with the spike cutoff and the model frozen at September 29; the frozen model reproduces my A5 claim of −1.35 exactly. Scores: −4.17, +1.47, +3.04, average +0.11 (95% interval −9.31 to +9.53). *Evidence:* Figure 1; `dashboard/track.py`.
@@ -22,7 +23,6 @@ Luke Griscom, FA 550. Executive Dashboard track. December 2, 2026.
 - **One-screen fit.** The decision screen is about 1,570 px tall at 1,400 px wide, about twice a laptop screen; my proposal says it fits on one.
 - **Robustness rows** on the evidence tab: not built. The numbers exist only in my A5 output files.
 - **Realized-vol trigger chart:** not built.
-- **Public deployment:** repository pushed, Streamlit Community Cloud not set up, so nobody but me can open the running page.
 - **Weekly refresh:** the rerun is one command, but downloading the three sources is by hand, and a late CFTC release has not been tested.
 - **Two-reader test:** no readers chosen yet.
 
@@ -43,7 +43,7 @@ Luke Griscom, FA 550. Executive Dashboard track. December 2, 2026.
 
 | Item | Must or nice | Status |
 |---|---|---|
-| Public deployment, so a reader who is not me can open it | Must | Repository ready; needs my Streamlit Cloud sign-in |
+| Redeploy after each weekly refresh (push the new processed data) | Must | Not tested yet; deployment itself works |
 | Decision screen fits one laptop screen | Must | Started (1,570 px, target about 800) |
 | Robustness rows on the evidence tab | Must | Not started |
 | Two-reader test | Must | No readers yet; planned for the week after the check-in |

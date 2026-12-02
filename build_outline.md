@@ -41,7 +41,7 @@ Every item is marked **Must** (the dashboard fails its track without it) or **Ni
 
 | # | Item | Must or Nice | Status | What is left |
 |---|---|---|---|---|
-| D1 | Public deployment (Streamlit Community Cloud) | Must | Started | Repository folder ready (dashboard, processed data, pipeline, README; raw files excluded). Waiting on the empty GitHub repo, then the Streamlit Cloud sign-in, which only I can do. |
+| D1 | Public deployment (Streamlit Community Cloud) | Must | Done | Live at https://cftcpositioningdashboard.streamlit.app/ from the `main` branch of github.com/lukegriscom/cftc-positioning-dashboard. Still to test: pushing refreshed data and seeing the app update. |
 | D2 | Two-reader test | Must | Waiting on me | Two people who have not seen the project open it on the latest report and say what they would do. Passes if their answer matches the verdict line without me explaining. Needs B4 and D1 first. |
 | D3 | README, limits and AMR log | Must | Started | `amr_log.csv` continues from A5 at #67. |
 
@@ -51,5 +51,5 @@ Every item is marked **Must** (the dashboard fails its track without it) or **Ni
 2. Missing-vol display (B2), only if the FRED files lag again.
 3. Add each Friday's report: re-download the CFTC and FRED files and rerun the refresh.
 4. Robustness rows (C2).
-5. Deploy (D1), then run the two-reader test (D2).
+5. Run the two-reader test on the live link (D2).
 6. Late-release test (A6), then the write-up (D3). C3 only if everything above is done.

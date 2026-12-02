@@ -4,6 +4,8 @@ Luke Griscom, FA 550 capstone (Executive Dashboard track).
 
 A decision screen for a Nasdaq-100 futures trader reading the CFTC Traders in Financial Futures report on a Friday after an implied-volatility spike. It shows whether asset managers' selling in the week after a spike, with both weeks' price moves held fixed, is still below zero, and scores every new spike against the claim made in A5 (−1.35 points of open interest, all years, top 10% of VXN rises, as of September 29, 2026).
 
+**Live app:** https://cftcpositioningdashboard.streamlit.app/
+
 ## Run it
 
 ```
