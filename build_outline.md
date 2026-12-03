@@ -2,7 +2,7 @@
 
 Luke Griscom, FA 550. Executive Dashboard track. Status as of December 2, 2026 (evening, after the data refresh).
 
-Every item is marked **Must** (the dashboard fails its track without it) or **Nice** (cut first if time runs short). The proposal's cut list was B1b, then C3; B1b was cut on December 2, so C3 is now first. Status is **Done**, **Started** or **Not started**. "Waiting on me" means the item needs a decision of mine, logged before I ask Claude for a view.
+Every item is marked **Must** (the dashboard fails its track without it) or **Nice** (cut first if time runs short). The proposal's cut list was B1b, then C3; B1b was cut on December 2, so C3 is now first and the live robustness rows (C2) second, with the fixed A5 table as the fallback (#83). The automated download (A5) stays in scope. Status is **Done**, **Started** or **Not started**. "Waiting on me" means the item needs a decision of mine, logged before I ask Claude for a view.
 
 ## A. Data and refresh
 
@@ -12,7 +12,7 @@ Every item is marked **Must** (the dashboard fails its track without it) or **Ni
 | A2 | Refresh step that holds back weeks the vol data has not reached | Must | Done | `pipeline/refresh.py` runs the pipeline unchanged, keeps weeks through the last date with vol and prices (October 6), and writes the four newer reports to `pending_positions.csv`. V1 to V6 run unchanged on the kept weeks and all pass. It only trims trailing weeks; a gap in the middle still fails V3, as in A3. Data through September 29 is identical to A4's. |
 | A3 | Fresh FRED files (VIXCLS, VXNCLS, VXDCLS, RVXCLS, VXVCLS) | Must | Done | Downloaded December 2, through December 1. Every value in the old files is unchanged in the new ones. |
 | A4 | Yahoo price file past October 29 | Must | Done | Downloaded December 2 with `auto_adjust=False`, through December 2. All 5,159 overlapping days match the old file exactly, so A4 and A5 numbers do not move from the price side. The new 2026 CFTC file runs to November 24; the refresh now joins every week (nothing pending) and V1 to V6 pass. Rows through October 6 are unchanged. |
-| A5 | Weekly refresh routine | Must | Started | The rerun is one command (`python pipeline/refresh.py`). Downloading the new CFTC file is still by hand. Nice: automate the download where cftc.gov is reachable. |
+| A5 | Weekly refresh routine | Must | Started | The rerun is one command (`python pipeline/refresh.py`). Downloading the new CFTC file is still by hand. Nice, kept in scope and off the cut list (#83): automate the download. |
 | A6 | A late CFTC release shows as a missing week, not a crash | Must | Not started | Test by removing the newest report and rerunning. |
 | A7 | CRSP price stage | Nice | Blocked | WRDS access not approved. The stage exists from A4; the dashboard labels prices as interim. |
 

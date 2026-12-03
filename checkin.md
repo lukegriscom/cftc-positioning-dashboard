@@ -45,23 +45,23 @@ Luke Griscom, FA 550. Executive Dashboard track. December 2, 2026.
 |---|---|---|
 | Redeploy after each weekly refresh (push the new processed data) | Must | Not tested yet; deployment itself works |
 | Decision screen fits one laptop screen | Must | Started (1,570 px, target about 800) |
-| Robustness rows on the evidence tab | Must | Not started |
+| Robustness results on the evidence tab | Must | Not started (live rows are cut-list item 2; the fixed A5 table is the fallback) |
 | Two-reader test | Must | No readers yet; planned for the week after the check-in |
 | A late CFTC release shows as a missing week, not a crash | Must | Not tested |
 | Weekly refresh documented and run each Friday | Must | Works by hand; documented in the README |
 | README, limits and final write-up | Must | README started |
 | What the screen shows if the FRED files lag the CFTC file | Must | A default is built; my choice is pending (#68) |
 | Realized-vol trigger chart | Nice | Not started |
-| Automated download of the three sources | Nice | Not started |
+| Automated download of the three sources | Nice | Not started; kept in scope, off the cut list |
 | CRSP prices instead of Yahoo | Nice | Blocked on WRDS access |
 
 **Least likely to finish:** the robustness rows (#82). If they do not come together, the evidence tab shows the A5 robustness numbers as a static table dated September 29 (week-after results at top 5% to 25%, from −1.46 to −0.96; back-to-back spikes in or out; the matched comparison), labeled as not updating with new data.
 
-**Cut list revisited.** Item 1, the Dow and Russell 2000 tiles, is cut. Item 2, the realized-vol trigger chart, stays and is now first. The new second item is the automated download: the manual download plus one-command refresh already works.
+**Cut list revisited.** Item 1, the Dow and Russell 2000 tiles, is cut. Item 2, the realized-vol trigger chart, stays and is now first. The new second item is the live robustness rows: if time runs short, the evidence tab uses the fixed A5 table above instead. I considered the automated download for that slot and kept it in scope (#83).
 
 ## 4. The log
 
-My capstone AMR log has 16 entries (#67 to #82), continuing the A1 to A5 log, all written on December 2. Nothing is logged between the proposal (November 11) and today because nothing capstone-specific was built in that time, and that gap is real. Today the log was kept as I went: each entry was written when the decision came up, and where I had no answer yet (#67, #69) my "I don't know yet" was logged before Claude's suggestion. Three entries are marked (#67 and #69 Accept with reasons; #80 Accept, reason still to write). The other 13 are unmarked; I am leaving them open rather than filling them in quickly to submit.
+My capstone AMR log has 17 entries (#67 to #83), continuing the A1 to A5 log, all written on December 2. Nothing is logged between the proposal (November 11) and today because nothing capstone-specific was built in that time, and that gap is real. Today the log was kept as I went: each entry was written when the decision came up, and where I had no answer yet (#67, #69) my "I don't know yet" was logged before Claude's suggestion. Three entries are marked (#67 and #69 Accept with reasons; #80 Accept, reason still to write). The other 14 are unmarked; I am leaving them open rather than filling them in quickly to submit.
 
 <div style="page-break-before: always"></div>
 
