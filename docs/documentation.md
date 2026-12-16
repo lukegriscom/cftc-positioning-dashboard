@@ -60,7 +60,15 @@ b is the number on the screen: extra selling in the week after a spike, against 
 | Evidence: weeks around a spike | Lines with 95% bands for weeks −2 to +4, Nasdaq-100 against the S&P 500, as reported | Showing it held fixed would hide the raw pattern the trader sees in the report, which is the thing the decision screen corrects. |
 | Evidence: robustness | One table of checks (cutoffs from 5 to 25%, back-to-back spikes kept, since 2020, S&P 500, spike week raw and held fixed) | Each row answers a different question, so a single chart would imply a series that is not there. |
 
-Colors: blue for the Nasdaq-100 and the all-years estimate, light blue for since 2020, gray for the S&P 500, so the comparison recedes. Layout: the decision screen fits a 1440 x 800 browser window with no scrolling (Dow and Russell tiles cut; method notes in a pop-up).
+![Figure 1. The decision screen for the December 14, 2026 report, top-10% sensitivity.](final/decision_screen_2026-12-14.png)
+
+*Figure 1. The decision screen for the December 14, 2026 report, top-10% sensitivity.*
+
+![Figure 2. The evidence tab: the raw weeks-around-a-spike path and the robustness table.](final/evidence_screen_2026-12-14.png)
+
+*Figure 2. The evidence tab: the raw weeks-around-a-spike path and the robustness table.*
+
+Colors: blue for the Nasdaq-100 and the all-years estimate, light blue for since 2020, gray for the S&P 500, so the comparison recedes. Layout: the decision screen fits a 1440 x 800 browser window with no scrolling. To get there I cut the Dow and Russell 2000 tiles (cut list item 1) and moved the track record's method note into a pop-up. The realized-vol trigger chart planned for the evidence tab was cut; the robustness table was built in its place.
 
 ## 5. What I found
 
