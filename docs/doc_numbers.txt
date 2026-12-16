@@ -1,0 +1,60 @@
+DATA
+  rows x columns: 21,420 x 34
+  report dates: 1,071, Jun 13, 2006 to Dec 14, 2026
+  indexes: ['Dow', 'Nasdaq-100', 'Russell 2000', 'S&P 500']; trader types: ['Asset manager', 'Dealer', 'Leveraged funds', 'Nonreportables', 'Other reportables']
+  equity-index rows: 21,420
+
+TOP 10%
+  Nasdaq-100  spike week: as reported -2.26 (-3.10 to -1.41), held fixed -0.04 (-0.96 to +0.88), n=107
+  Nasdaq-100  week after, all years: as reported -1.74, held fixed -1.37 (-2.11 to -0.62), n=93
+  Nasdaq-100  week after, since 2020: held fixed -0.51 (-1.58 to +0.56), n=30
+  S&P 500     spike week: as reported -2.32 (-2.76 to -1.87), held fixed -0.68 (-1.11 to -0.25), n=107
+  S&P 500     week after, all years: as reported -0.27, held fixed -0.39 (-0.83 to +0.05), n=92
+  S&P 500     week after, since 2020: held fixed -0.50 (-1.14 to +0.15), n=30
+  claim as of Sep 29: -1.35 (-2.09 to -0.61), n=92; frozen VXN cutoff 14.74%; model spike coef -1.35
+    new spike Oct 20: VXN +19.3%, spike week +0.88, week after -4.55, QQQ +0.5% , isolated yes, score -4.17
+    new spike Nov 03: VXN +22.6%, spike week +2.89, week after -0.12, QQQ -1.5% , isolated yes, score +1.47
+    new spike Nov 17: VXN +20.5%, spike week +3.50, week after +1.20, QQQ -2.9% , isolated yes, score +3.04
+  running average: +0.11 (-9.31 to +9.53), n=3
+
+TOP 5%
+  Nasdaq-100  spike week: as reported -2.80 (-4.07 to -1.52), held fixed -0.22 (-1.49 to +1.06), n=54
+  Nasdaq-100  week after, all years: as reported -1.75, held fixed -1.40 (-2.59 to -0.22), n=52
+  Nasdaq-100  week after, since 2020: held fixed +0.02 (-2.05 to +2.08), n=14
+  S&P 500     spike week: as reported -2.75 (-3.41 to -2.10), held fixed -0.79 (-1.39 to -0.19), n=54
+  S&P 500     week after, all years: as reported -0.05, held fixed -0.26 (-0.85 to +0.34), n=49
+  S&P 500     week after, since 2020: held fixed +0.02 (-0.84 to +0.88), n=15
+  claim as of Sep 29: -1.46 (-2.66 to -0.26), n=51; frozen VXN cutoff 21.02%; model spike coef -1.46
+    new spike Nov 03: VXN +22.6%, spike week +2.89, week after -0.12, QQQ -1.5% , isolated yes, score +1.63
+  running average: +1.63 (n/a to n/a), n=1
+
+TOP 15%
+  Nasdaq-100  spike week: as reported -2.13 (-2.76 to -1.50), held fixed -0.12 (-0.83 to +0.59), n=161
+  Nasdaq-100  week after, all years: as reported -1.38, held fixed -1.25 (-1.88 to -0.62), n=132
+  Nasdaq-100  week after, since 2020: held fixed -0.62 (-1.42 to +0.18), n=45
+  S&P 500     spike week: as reported -1.92 (-2.28 to -1.56), held fixed -0.32 (-0.69 to +0.06), n=161
+  S&P 500     week after, all years: as reported -0.13, held fixed -0.25 (-0.61 to +0.11), n=136
+  S&P 500     week after, since 2020: held fixed -0.38 (-0.91 to +0.15), n=45
+  claim as of Sep 29: -1.32 (-1.96 to -0.69), n=130; frozen VXN cutoff 11.36%; model spike coef -1.32
+    new spike Oct 20: VXN +19.3%, spike week +0.88, week after -4.55, QQQ +0.5% , isolated yes, score -4.31
+    new spike Nov 03: VXN +22.6%, spike week +2.89, week after -0.12, QQQ -1.5% , isolated yes, score +1.32
+    new spike Nov 17: VXN +20.5%, spike week +3.50, week after +1.20, QQQ -2.9% , isolated yes, score +2.95
+    new spike Dec 08: VXN +12.1%, spike week -0.25, week after -0.95, QQQ -2.8% , isolated yes, score +0.80
+  running average: +0.19 (-4.80 to +5.18), n=4
+
+ROBUSTNESS (Nasdaq-100, week after, held fixed, all years)
+  top 5%: -1.40 (-2.59 to -0.22), n=52
+  top 10%: -1.37 (-2.11 to -0.62), n=93
+  top 15%: -1.25 (-1.88 to -0.62), n=132
+  top 20%: -1.12 (-1.66 to -0.57), n=175
+  top 25%: -0.95 (-1.45 to -0.45), n=212
+  back-to-back kept, top 10%: -1.42 (-2.12 to -0.72), n=107
+
+LATEST REPORT (top 10%)
+  print(latest[["report_date", "pct_d_vol", "spike_cutoff", "is_spike", "activity", "activity_pctile"]].round(2).to_string())
+             report_date  pct_d_vol  spike_cutoff  is_spike  activity  activity_pctile
+index                                                                                 
+S&P 500       2026-12-14      12.73         18.35     False     -1.39            19.35
+Nasdaq-100    2026-12-14       4.00         14.81     False     -0.95            34.86
+Dow           2026-12-14      16.54         16.74     False     -2.02            20.93
+Russell 2000  2026-12-14       4.84         13.94     False     -1.35            24.02

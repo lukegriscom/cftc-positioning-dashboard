@@ -65,7 +65,7 @@ joined_through = df["report_date"].max()
 # ------------------------------------------------------------------ header and controls (one row)
 st.title("Friday's CFTC report: is the selling over?")
 st.caption(f"Asset managers in E-mini Nasdaq-100 and S&P 500 futures · report of **{joined_through:%B %d, %Y}** "
-           f"(positions as of that Tuesday) · changes in points of the prior week's open interest")
+           f"(positions as of {joined_through:%A}'s close) · changes in points of the prior week's open interest")
 cc1, cc2 = st.columns([3, 1])
 with cc1:
     sens_label = st.radio("Spike sensitivity: how big a weekly rise in the index's own implied vol counts as a spike",
