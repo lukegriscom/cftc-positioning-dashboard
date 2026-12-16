@@ -62,13 +62,13 @@ b is the number on the screen: extra selling in the week after a spike, against 
 
 ![Figure 1. The decision screen for the December 14, 2026 report, top-10% sensitivity.](final/decision_screen_2026-12-14.png)
 
-*Figure 1. The decision screen for the December 14, 2026 report, top-10% sensitivity.*
+*Figure 1. The decision screen for the December 14, 2026 report, top-10% sensitivity, in the default dark theme.*
 
 ![Figure 2. The evidence tab: the raw weeks-around-a-spike path and the robustness table.](final/evidence_screen_2026-12-14.png)
 
 *Figure 2. The evidence tab: the raw weeks-around-a-spike path and the robustness table.*
 
-Colors: blue for the Nasdaq-100 and the all-years estimate, light blue for since 2020, gray for the S&P 500, so the comparison recedes. Layout: the decision screen fits a 1440 x 800 browser window with no scrolling. To get there I cut the Dow and Russell 2000 tiles (cut list item 1) and moved the track record's method note into a pop-up. The realized-vol trigger chart planned for the evidence tab was cut; the robustness table was built in its place.
+Colors and theme: blue for the Nasdaq-100 and gray for the S&P 500, so the comparison recedes. The period is shown by fill (filled dot all years, hollow dot since 2020) instead of a paler second blue, which falls below 3:1 contrast on a light background. The app opens in a dark theme and the viewer can switch to light in the menu; every mark color keeps at least 3:1 contrast on both. Layout: the decision screen fits a 1440 x 900 laptop display with the browser in full screen, with no scrolling. To get there I cut the Dow and Russell 2000 tiles (cut list item 1) and moved the track record's method note into a pop-up. The realized-vol trigger chart planned for the evidence tab was cut; the robustness table was built in its place.
 
 ## 5. What I found
 

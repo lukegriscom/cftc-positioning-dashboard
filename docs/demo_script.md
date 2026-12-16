@@ -26,7 +26,7 @@ This panel is the core of the project. After a Nasdaq-100 spike, asset managers 
 
 Directly under it is the since-2020 number, −0.51, with an interval that crosses zero. I put it right there so nobody reads the headline without its weaker recent version.
 
-The chart shows the same estimates as dots with 95 percent intervals, for both indexes and both periods. I used dots and intervals rather than bars because in A3 a ranked chart without intervals made differences between indexes look real when they were noise. Here you can see at a glance that the S&P 500's interval touches zero: the follow-through is a Nasdaq-100 pattern.
+The chart shows the same estimates as dots with 95 percent intervals, for both indexes: filled dots for all years, hollow dots since 2020. I used dots and intervals rather than bars because in A3 a ranked chart without intervals made differences between indexes look real when they were noise. Here you can see at a glance that the S&P 500's interval touches zero: the follow-through is a Nasdaq-100 pattern.
 
 **[4:05, the track record table]**
 The track record is an out-of-sample test. My A5 claim was −1.35, as of September 29. Since then there have been three Nasdaq-100 spikes. Each one is scored with the spike cutoff and the model frozen at September 29, so new data can't redefine a spike or refit the model it's being tested against.

@@ -6,3 +6,5 @@ Logging under this rule started on December 16, 2026. Decisions from the Decembe
 
 Format: `date time | what the assistant suggested | verdict | my reason`
 
+- 2026-12-16 18:01 | Redesigned decision screen: fits a 1440x800 window, tiles grouped by index, index choice beside the sensitivity buttons, track-record method in a pop-up, light theme | Modify: make the UI cleaner and better formatted, possibly with a dark theme | "more clean and formatted maybe a dark theme as well"
+
