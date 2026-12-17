@@ -4,7 +4,7 @@
 - Open https://cftcpositioningdashboard.streamlit.app/ in Edge. If it shows "This app has gone to sleep", click the button and wait until the dashboard appears.
 - Press F11 for full screen. Leave the sensitivity on the middle option (top 10%) and the index on Nasdaq-100.
 - Start recording with Win+Alt+R (Xbox Game Bar records the Edge window; turn the microphone on with Win+Alt+M). Stop with Win+Alt+R. The file lands in Videos\Captures.
-- Speak at a normal pace. The demo part is about 660 words, about 5 minutes with the clicks; the questions take about 2.
+- Speak at a normal pace. The demo is about 5 minutes with the clicks and the questions about 2.3, so about 7.3 in total (limit 8). If a practice run goes over, drop the "bigger the spike I require" sentence in Question 1 first.
 
 ---
 
@@ -47,17 +47,20 @@ The robustness table asks whether the result depends on my choices. It stays bel
 
 ---
 
-## Part 2: the two questions (about 2 minutes, in your own words)
+## Part 2: the two questions (about 2.3 minutes)
 
-These answers are the graded part, so they need to be yours. Fill in the blanks from `questions_prep.md` before recording, or tell me your rough answers and I'll tighten the wording without changing what you say.
+**[Question 1: Who is this for, what question do they have, and does what you built answer it?]**
+This is for E-mini futures traders, mainly Nasdaq-100, with the S&P 500 as the comparison, reading the CFTC report on a Friday afternoon. Their question: after a high-volatility week, does the report tell them whether asset managers will keep selling next week?
 
-**Question 1. Who is this for, what question do they have, and does what you built answer it?**
-- "This is for ______ (a named reader, one sentence)."
-- "Their question is ______ (one sentence)."
-- "Does it answer it? ______ (yes / partly / no), because ______."
-- "Where my answer runs out: I do not know ______, but here is how I would find out: ______."
+Does it answer it? Partly. As reported, the biggest selling is in the spike week itself, but most of that is just the price drop: once I hold prices fixed, the spike week is about zero. The week after is where the signal is: about 1.4 points of extra selling over twenty years, even with prices held fixed. The bigger the spike I require, the bigger that selling gets, from about −0.95 at the top 25 percent to −1.4 at the top 5. But since 2020 it isn't distinguishable from zero, so it's a lean, not a prediction.
 
-**Question 2. If you built this for a different audience, what elements would remain the same?**
-- "A different audience would be ______. They would ask ______."
-- "What I would keep: ______, because ______."
-- "What I would change: ______, because ______."
+Where my answer runs out: I don't know exactly why they sell. The selling is there even after accounting for which way the price moved, which goes against both buying at support and trading momentum. My guess is risk management, not wanting to hold into uncertainty, but the CFTC data can't show that. To find out, I would [PICK ONE: (a) check the monthly N-PORT holdings filings of the big mutual funds to see whether they cut equity futures in the weeks after spikes; (b) compare the selling with estimates of flows from volatility-targeting and risk-parity funds, which are built to cut exposure when volatility rises; (c) ask traders on asset-manager desks how their risk limits react to a volatility spike].
+
+**[Question 2: If you built this for a different audience, what elements would remain the same?]**
+For a different audience, I'd pick long-term index investors. Their question is different: should I cut my exposure around high-volatility events and buy back in when volatility settles down?
+
+What I'd keep: the spike weeks. The investor's decision still centers on what to do during a high-volatility event, so the same definition of a spike applies. [OPTIONAL: And the sensitivity setting, because how big a spike has to be before you act depends on your risk tolerance.]
+
+What I'd change: I'd drop the CFTC positioning. Most futures aren't held to expiry. They're traded on short time frames as leverage, and an E-mini S&P contract is 50 times the index while a micro is 5 times. So what futures traders did last week doesn't answer a long-term investor's question. In its place I'd add a test of selling at a volatility spike versus holding through it. A lot of the gains and losses happen in those high-volatility stretches, so the answer would depend on the investor's risk tolerance.
+
+**[Stop recording: Win+Alt+R]**
