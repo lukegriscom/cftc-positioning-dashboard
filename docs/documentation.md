@@ -49,13 +49,13 @@ b is the number on the screen: extra selling in the week after a spike, against 
 
 | View | Encoding chosen | Why not the alternative |
 |---|---|---|
-| Verdict line | One sentence at the top, picked by the data from three wordings (spike this week; no spike; since-2020 average at or above zero) | A green or red signal would claim more than intervals that cross zero since 2020 allow; leaving the reader to interpret the numbers alone fails the "without me in the room" test (#67, #79). |
-| Spike sensitivity | Three named levels (top 5, 10, 15%) as radio buttons | A fixed cutoff hides that "spike" is a judgment, and a free slider invites hunting for the most dramatic number; three named levels match how a trader describes a move (#77). |
-| Index choice | One dropdown that changes only the big number | I dropped the all-years/since-2020 switch because the chart always shows both, which kept the screen at two controls (#80). |
+| Verdict line | One sentence at the top, picked by the data from three wordings (spike this week; no spike; since-2020 average at or above zero) | A green or red signal would claim more than intervals that cross zero since 2020 allow; leaving the reader to interpret the numbers alone fails the "without me in the room" test. |
+| Spike sensitivity | Three named levels (top 5, 10, 15%) as radio buttons | A fixed cutoff hides that "spike" is a judgment, and a free slider invites hunting for the most dramatic number; three named levels match how a trader describes a move. |
+| Index choice | One dropdown that changes only the big number | I dropped the all-years/since-2020 switch because the chart always shows both, which kept the screen at two controls. |
 | This week, 4 tiles | Two big numbers per index: the vol move against its cutoff, and asset managers' change with its rank since 2006 | A table of all five trader types, like my A4 week explorer, buries the two facts the trader needs: is this a spike, and is the selling unusual. |
 | The week after, 1 number | The all-years estimate large, with its interval, the as-reported value and the since-2020 estimate under it | A chart alone makes the reader estimate the value the verdict rests on; the since-2020 number sits directly under it so the headline is never read without its weaker recent version. |
 | Week-after chart | Dot with 95% interval on one shared axis with zero marked, both indexes and both periods | In A3 a ranked chart without intervals made index differences look real when they were noise; a dot and interval shows at a glance whether zero is inside. |
-| Track record | A small table of each new spike with its score, the average, and the method in a pop-up | Three spikes are too few for a chart, and each needs its exact numbers; scoring with prices held fixed rather than as reported tests the claim I actually made (#69, #76). |
+| Track record | A small table of each new spike with its score, the average, and the method in a pop-up | Three spikes are too few for a chart, and each needs its exact numbers; scoring with prices held fixed rather than as reported tests the claim I actually made. |
 | Limits | Three short lines, always visible under the screen | A limitation on another tab is not read before a trade. |
 | Evidence: weeks around a spike | Lines with 95% bands for weeks −2 to +4, Nasdaq-100 against the S&P 500, as reported | Showing it held fixed would hide the raw pattern the trader sees in the report, which is the thing the decision screen corrects. |
 | Evidence: robustness | One table of checks (cutoffs from 5 to 25%, back-to-back spikes kept, since 2020, S&P 500, spike week raw and held fixed) | Each row answers a different question, so a single chart would imply a series that is not there. |
@@ -94,4 +94,4 @@ My central claim is that Nasdaq-100 asset managers sell more in the week after a
 
 ## How AI was used
 
-I built this with Claude (Opus 5.5). My decisions are logged: rows #67 to #83 of my cumulative AMR log for the December 2 session, and `decisions.md` from December 16, when I set up the Week 11 logging rule in `CLAUDE.md`. Each logged reason is one I gave.
+I built this with Claude (Opus 5.5). The submitted log is `decisions.md`, which the assistant writes under the Week 11 rule in `CLAUDE.md`: date and time, what was suggested, my verdict, and my reason. I set the rule up on December 16, so it covers the final build; decisions from the December 2 check-in session were logged in my semester AMR log before that and are not part of this log. Where I picked a reason from options the assistant offered, the entry says so.
