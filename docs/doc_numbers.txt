@@ -51,7 +51,6 @@ ROBUSTNESS (Nasdaq-100, week after, held fixed, all years)
   back-to-back kept, top 10%: -1.42 (-2.12 to -0.72), n=107
 
 LATEST REPORT (top 10%)
-  print(latest[["report_date", "pct_d_vol", "spike_cutoff", "is_spike", "activity", "activity_pctile"]].round(2).to_string())
              report_date  pct_d_vol  spike_cutoff  is_spike  activity  activity_pctile
 index                                                                                 
 S&P 500       2026-12-14      12.73         18.35     False     -1.39            19.35
